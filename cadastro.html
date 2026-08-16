@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- Formulário -->
+    <form id="form1" name="form1" method="post" action="processaCadastro.php">
+        <fieldset>
+            <legend>Formulário - Lojas Brincos e Companhia</legend>
+            <!-- Nome completo -->
+            <p>
+                <label for="nome1">Nome completo:</label><br>
+                <input name="nome1" type="text" id="nome1" placeholder="Digite o nome completo..." required>
+            </p>
+            <!-- Idade -->
+            <p>
+                <label for="idade2">Idade:</label><br>
+                <input name="idade2" type="number" id="idade2" placeholder="Digite sua idade..." required>
+            </p>
+            <!-- Profissão -->
+            <p>
+                <label for="profissao3">Profissão:</label><br>
+                <input name="profissao3" type="text" id="profissao3" placeholder="Digite sua profissão..." required>
+            </p>
+            <!-- Salário pretendido -->
+            <p>
+                <label for="salario4">Salário pretendido:</label><br>
+                <input name="salario4" type="text" id="salario4" placeholder="Exemplo: R$ 1.621,00" required>
+            </p>
+            <!-- Experiência anterior -->
+            <p>
+                <label for="experiencia5">Experiência anterior:</label><br>
+                <textarea name="experiencia5" id="experiencia5" placeholder="Digite aqui sua experiência anterior..."  required></textarea>
+            </p>
+            <!-- Botão enviar -->
+            <p>
+                <input name="enviar" id="enviar" type="submit" value="Enviar">
+            </p>
+        </fieldset>
+    </form>
+</body>
+</html>
